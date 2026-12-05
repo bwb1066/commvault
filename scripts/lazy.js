@@ -5,7 +5,7 @@ import initWebSDK from './websdk.js';
 import initPersonalization from './personalization.js';
 
 /**
- * Brand Concierge floating bubble (commvault's header has no icon-only
+ * Brand Chat floating bubble (commvault's header has no icon-only
  * affordance to sit beside, and commvault.com uses a corner chat bubble).
  * The widget itself is lazy-loaded on first click.
  */
@@ -15,11 +15,11 @@ function addChatbot() {
   const btn = document.createElement('button');
   btn.className = 'chatbot-bubble';
   btn.type = 'button';
-  btn.setAttribute('aria-label', 'Ask the Brand Concierge');
+  btn.setAttribute('aria-label', 'Ask AI');
   btn.innerHTML = SPARKLE_SVG;
   btn.addEventListener('click', async () => {
-    const { default: openBrandConcierge } = await import('./brand-concierge-trigger.js');
-    openBrandConcierge();
+    const { default: openBrandChat } = await import('./brand-chat-trigger.js');
+    openBrandChat();
   });
   document.body.append(btn);
 }

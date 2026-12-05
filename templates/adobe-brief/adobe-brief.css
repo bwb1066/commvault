@@ -68,7 +68,7 @@ body.adobe-brief-template {
     outline-offset: 4px;
   }
 
-  /* Brand Concierge bubble: sit above the page pager */
+  /* Brand Chat bubble: sit above the page pager */
   .chatbot-bubble {
     bottom: calc(var(--foot) + 16px);
   }
